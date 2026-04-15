@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="row justify-content-center mt-5">
+
+        <div class="col-md-6">
+
+            <div class="auth-card text-center">
+
+                <h2 class="mb-3">
+                    Acceso Premium
+                </h2>
+
+                <p class="mb-4">
+                    Desbloquea todas las clases de yoga,
+                    meditaciones y contenido exclusivo.
+                </p>
+
+                <h3 class="mb-4">
+                    $299 MXN / mes
+                </h3>
+
+                <a href="{% url 'checkout' %}"
+                   class="btn btn-success btn-premium w-100">
+                   Suscribirme ahora
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

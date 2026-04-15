@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="row justify-content-center align-items-center"
+         style="min-height:80vh;">
+
+        <div class="col-md-5">
+
+            <div class="auth-card">
+
+                <h2 class="auth-title">
+                    Crear Cuenta
+                </h2>
+
+             <form method="POST">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label>Usuario</label>
+        {{ form.username }}
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+        {{ form.email }}
+    </div>
+
+    <div class="mb-3">
+        <label>Contraseña</label>
+        {{ form.password1 }}
+    </div>
+
+    <div class="mb-3">
+        <label>Confirmar Contraseña</label>
+        {{ form.password2 }}
+    </div>
+
+    <button class="btn btn-success btn-premium w-100">
+        Registrarme
+    </button>
+
+</form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

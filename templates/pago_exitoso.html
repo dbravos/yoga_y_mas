@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="row justify-content-center align-items-center"
+         style="min-height:80vh;">
+
+        <div class="col-md-6">
+
+            <div class="auth-card text-center">
+
+               <h2>Pago recibido 🎉</h2>
+
+               <p>
+                 Tu acceso se activará en unos segundos.
+               </p>
+
+<a href="{% url 'dashboard' %}" class="btn btn-primary">
+    Ir al Dashboard
+</a>
+
+                <p class="mb-4">
+                    Ya puedes acceder a todas las clases premium.
+                </p>
+
+                <a href="{% url 'dashboard' %}"
+                   class="btn btn-primary btn-premium w-100">
+
+                    Ir al Dashboard
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
